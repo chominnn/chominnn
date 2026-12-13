@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="302" viewBox="0 0 720 302" role="img" aria-labelledby="t d">
+  <title id="t">chomin · DevOps Engineer</title>
+  <desc id="d">터미널에서 kubectl get engineer chomin -o wide 를 실행한 화면. ROLE devops/infra, DOMAIN foodtech, PLATFORM aws-eks, STATUS Running, EXPERIENCE 6y, CERT CKA. 이어서 cat motto.txt 출력: 안정성을 지키며 비용을 최적화합니다. 네트워크에서 클라우드까지, 코드와 검증으로 견고한 시스템을 만듭니다.</desc>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", "DejaVu Sans Mono", monospace; font-size: 15px; fill: #e6edf3; }
+    .ko { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "D2Coding", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", monospace; }
+    .title { font-size: 13px; fill: #8b949e; }
+    .mu { fill: #8b949e; }
+    .gr { fill: #3fb950; }
+    .bl { fill: #58a6ff; }
+    .rd { fill: #ff7b72; }
+    .cy { fill: #39c5cf; }
+    .pu { fill: #d2a8ff; }
+    .b { font-weight: 700; }
+
+    .show { opacity: 0; animation: show .01s linear forwards; }
+    .cover { fill: #0d1117; transform-box: fill-box; transform-origin: 100% 50%; }
+    .caret { fill: #e6edf3; opacity: .9; }
+
+    #c1 { animation: erase 1.4s steps(35, end) .5s forwards; }
+    #k1 { animation: type1 1.4s steps(35, end) .5s forwards, hide .01s linear 2.1s forwards; }
+    #out1 { animation-delay: 2.1s; }
+    #out2 { animation-delay: 2.18s; }
+    #p2 { animation-delay: 2.5s; }
+    #c2 { animation: erase .65s steps(13, end) 2.8s forwards; }
+    #k2 { animation: type2 .65s steps(13, end) 2.8s forwards, hide .01s linear 3.65s forwards; }
+    #m1 { animation-delay: 3.65s; }
+    #m2 { animation-delay: 3.73s; }
+    #p3 { animation-delay: 4.1s; }
+    #k3 { animation: blink 1.1s step-end 4.1s infinite; }
+
+    @keyframes show { to { opacity: 1; } }
+    @keyframes hide { to { opacity: 0; } }
+    @keyframes erase { to { transform: scaleX(0); } }
+    @keyframes type1 { to { transform: translateX(315px); } }
+    @keyframes type2 { to { transform: translateX(117px); } }
+    @keyframes blink { 50% { opacity: 0; } }
+
+    @media (prefers-reduced-motion: reduce) {
+      .show { animation: none; opacity: 1; }
+      .cover, #k1, #k2 { display: none; }
+      #k3 { animation: none; }
+    }
+  </style>
+
+  <!-- window -->
+  <rect width="720" height="302" rx="12" fill="#0d1117"/>
+  <path d="M0 38V12A12 12 0 0 1 12 0H708A12 12 0 0 1 720 12V38Z" fill="#161b22"/>
+  <path d="M0 38.5H720" stroke="#30363d"/>
+  <circle cx="22" cy="19" r="6" fill="#ff5f57"/>
+  <circle cx="42" cy="19" r="6" fill="#febc2e"/>
+  <circle cx="62" cy="19" r="6" fill="#28c840"/>
+  <text x="360" y="23.5" text-anchor="middle" class="title">chomin@seoul: ~</text>
+
+  <!-- $ kubectl get engineer chomin -o wide -->
+  <text x="28" y="78" textLength="162" lengthAdjust="spacing"><tspan class="mu">(</tspan><tspan class="bl">⎈</tspan><tspan class="mu">|</tspan><tspan class="rd">seoul</tspan><tspan class="mu">:</tspan><tspan class="cy">devops</tspan><tspan class="mu">)</tspan><tspan class="gr"> $</tspan></text>
+  <text x="199" y="78" textLength="315" lengthAdjust="spacing">kubectl get engineer chomin -o wide</text>
+  <rect id="c1" class="cover" x="199" y="61" width="315" height="22"/>
+  <rect id="k1" class="caret" x="199" y="64" width="9" height="18"/>
+
+  <g id="out1" class="show">
+    <text x="28" y="110" class="mu">NAME</text>
+    <text x="109" y="110" class="mu">ROLE</text>
+    <text x="244" y="110" class="mu">DOMAIN</text>
+    <text x="343" y="110" class="mu">PLATFORM</text>
+    <text x="442" y="110" class="mu">STATUS</text>
+    <text x="532" y="110" class="mu">EXPERIENCE</text>
+    <text x="649" y="110" class="mu">CERT</text>
+  </g>
+  <g id="out2" class="show">
+    <text x="28" y="134">chomin</text>
+    <text x="109" y="134">devops/infra</text>
+    <text x="244" y="134">foodtech</text>
+    <text x="343" y="134">aws-eks</text>
+    <text x="442" y="134" class="gr">Running</text>
+    <text x="532" y="134">6y</text>
+    <text x="649" y="134" class="pu">CKA</text>
+  </g>
+
+  <!-- $ cat motto.txt -->
+  <g id="p2" class="show">
+    <text x="28" y="176" textLength="162" lengthAdjust="spacing"><tspan class="mu">(</tspan><tspan class="bl">⎈</tspan><tspan class="mu">|</tspan><tspan class="rd">seoul</tspan><tspan class="mu">:</tspan><tspan class="cy">devops</tspan><tspan class="mu">)</tspan><tspan class="gr"> $</tspan></text>
+    <text x="199" y="176" textLength="117" lengthAdjust="spacing">cat motto.txt</text>
+    <rect id="c2" class="cover" x="199" y="159" width="117" height="22"/>
+    <rect id="k2" class="caret" x="199" y="162" width="9" height="18"/>
+  </g>
+  <text id="m1" class="show ko b" x="28" y="208">안정성을 지키며 비용을 최적화합니다.</text>
+  <text id="m2" class="show ko mu" x="28" y="232">네트워크에서 클라우드까지, 코드와 검증으로 견고한 시스템을 만듭니다.</text>
+
+  <!-- idle prompt -->
+  <g id="p3" class="show">
+    <text x="28" y="274" textLength="162" lengthAdjust="spacing"><tspan class="mu">(</tspan><tspan class="bl">⎈</tspan><tspan class="mu">|</tspan><tspan class="rd">seoul</tspan><tspan class="mu">:</tspan><tspan class="cy">devops</tspan><tspan class="mu">)</tspan><tspan class="gr"> $</tspan></text>
+    <rect id="k3" class="caret" x="199" y="260" width="9" height="18"/>
+  </g>
+
+  <rect x=".5" y=".5" width="719" height="301" rx="11.5" fill="none" stroke="#30363d"/>
+</svg>
