@@ -4,7 +4,7 @@
 
 <br/><br/>
 
-<a href="https://chominnn.dev/"><img src="https://img.shields.io/badge/Tech_Blog-chominnn.dev-3182F6?style=flat-square&logo=rss&logoColor=white" alt="Tech Blog" /></a>
+<a href="https://portfolio-blue-mu-23.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Tech_Blog-3182F6?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio · Tech Blog" /></a>
 <a href="https://www.linkedin.com/in/chominn"><img src="https://img.shields.io/badge/LinkedIn-chominn-0A66C2?style=flat-square" alt="LinkedIn" /></a>
 <a href="mailto:bcm754@naver.com"><img src="https://img.shields.io/badge/Email-bcm754%40naver.com-03C75A?style=flat-square&logo=naver&logoColor=white" alt="Email" /></a>
 <img src="https://img.shields.io/badge/CKA-Certified_Kubernetes_Administrator-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="CKA" />
@@ -102,28 +102,28 @@ REVISION  CHANGE-CAUSE
 <sub><code>status.phase: Running</code> · Kubernetes·FinOps 기술 이야기부터 채용·협업 제안까지 편하게 연락 주세요 · <a href="mailto:bcm754@naver.com">bcm754@naver.com</a></sub>
 </div>
 
-<!-- 블로그 글 링크. 도메인이 바뀌면 https://chominnn.dev 부분만 일괄 치환하면 됩니다. -->
+<!-- 블로그 글 링크. 사이트 주소가 바뀌면 https://portfolio-blue-mu-23.vercel.app 부분만 일괄 치환하면 됩니다. -->
 
-[bg-upgrade]: https://chominnn.dev/posts/eks-bluegreen-upgrade.html
-[bg-preflight]: https://chominnn.dev/posts/eks-bluegreen-preflight.html
-[bg-irsa]: https://chominnn.dev/posts/eks-bluegreen-irsa-trust.html
-[bg-shared]: https://chominnn.dev/posts/eks-bluegreen-shared-resources.html
-[bg-parity]: https://chominnn.dev/posts/eks-green-parity-check.html
-[gitops]: https://chominnn.dev/posts/gitops-platform-rebuild.html
-[keda-guard]: https://chominnn.dev/posts/keda-oom-death-spiral.html
-[karpenter]: https://chominnn.dev/posts/karpenter-consolidation.html
-[vmagent]: https://chominnn.dev/posts/multi-cluster-metrics-vmagent.html
-[grafana]: https://chominnn.dev/posts/grafana-dashboard-gitops.html
-[otel]: https://chominnn.dev/posts/otel-tempo-tracing.html
-[mfa]: https://chominnn.dev/posts/iam-mfa-enforcement.html
-[endpoint]: https://chominnn.dev/posts/eks-public-endpoint-lockdown.html
-[ecr]: https://chominnn.dev/posts/dockerhub-to-ecr.html
-[alb-group]: https://chominnn.dev/posts/finops-per-service-alb.html
-[internal-dns]: https://chominnn.dev/posts/finops-internal-dns.html
-[canary]: https://chominnn.dev/posts/canary-5xx-troubleshooting.html
-[rollout-409]: https://chominnn.dev/posts/rollout-degraded-409.html
-[kubelet]: https://chominnn.dev/posts/kubelet-4h-timeout.html
-[valkey-leak]: https://chominnn.dev/posts/valkey-connection-leak.html
-[alb-node]: https://chominnn.dev/posts/alb-node-replacement-timeout.html
-[keda-incident]: https://chominnn.dev/posts/keda-multi-trigger-scaling.html
-[oom-dump]: https://chominnn.dev/posts/jvm-oom-heap-dump.html
+[bg-upgrade]: https://portfolio-blue-mu-23.vercel.app/posts/eks-bluegreen-upgrade.html
+[bg-preflight]: https://portfolio-blue-mu-23.vercel.app/posts/eks-bluegreen-preflight.html
+[bg-irsa]: https://portfolio-blue-mu-23.vercel.app/posts/eks-bluegreen-irsa-trust.html
+[bg-shared]: https://portfolio-blue-mu-23.vercel.app/posts/eks-bluegreen-shared-resources.html
+[bg-parity]: https://portfolio-blue-mu-23.vercel.app/posts/eks-green-parity-check.html
+[gitops]: https://portfolio-blue-mu-23.vercel.app/posts/gitops-platform-rebuild.html
+[keda-guard]: https://portfolio-blue-mu-23.vercel.app/posts/keda-oom-death-spiral.html
+[karpenter]: https://portfolio-blue-mu-23.vercel.app/posts/karpenter-consolidation.html
+[vmagent]: https://portfolio-blue-mu-23.vercel.app/posts/multi-cluster-metrics-vmagent.html
+[grafana]: https://portfolio-blue-mu-23.vercel.app/posts/grafana-dashboard-gitops.html
+[otel]: https://portfolio-blue-mu-23.vercel.app/posts/otel-tempo-tracing.html
+[mfa]: https://portfolio-blue-mu-23.vercel.app/posts/iam-mfa-enforcement.html
+[endpoint]: https://portfolio-blue-mu-23.vercel.app/posts/eks-public-endpoint-lockdown.html
+[ecr]: https://portfolio-blue-mu-23.vercel.app/posts/dockerhub-to-ecr.html
+[alb-group]: https://portfolio-blue-mu-23.vercel.app/posts/finops-per-service-alb.html
+[internal-dns]: https://portfolio-blue-mu-23.vercel.app/posts/finops-internal-dns.html
+[canary]: https://portfolio-blue-mu-23.vercel.app/posts/canary-5xx-troubleshooting.html
+[rollout-409]: https://portfolio-blue-mu-23.vercel.app/posts/rollout-degraded-409.html
+[kubelet]: https://portfolio-blue-mu-23.vercel.app/posts/kubelet-4h-timeout.html
+[valkey-leak]: https://portfolio-blue-mu-23.vercel.app/posts/valkey-connection-leak.html
+[alb-node]: https://portfolio-blue-mu-23.vercel.app/posts/alb-node-replacement-timeout.html
+[keda-incident]: https://portfolio-blue-mu-23.vercel.app/posts/keda-multi-trigger-scaling.html
+[oom-dump]: https://portfolio-blue-mu-23.vercel.app/posts/jvm-oom-heap-dump.html
